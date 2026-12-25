@@ -1,1 +1,25 @@
+# One-way ANOVA
 
+## 1. What is ANOVA
+Analysis of Variance.
+
+## My Question Scenario
+The Department of Agriculture Sabah wishes to investigate whether the mean paddy yield (kg per 
+plot) differs among three paddy varieties: MR219, MR297 and Bario, cultivated in Kota Belud, Sabah.
+A total of 18 independent experimental plots were used in this study. Six different plots were 
+randomly assigned to each paddy variety. Each column in the table represents the paddy yield 
+recorded from six different experimental plots. The plot numbers (1–6) are used only to identify the 
+observations within each variety and do not represent the same physical plots across the three 
+varieties.
+
+# Objective
+To determine whether there is a significant difference among the population means of three groups
+
+# Data given by my question
+MR219 = {52,55,49,53,51,56}
+MR297 = {58,61,57,60,62,59}
+Bario = {48,50,47,51,49,46}
+
+# Hypotheses
+- Ho (Null Hypothesi): All population means are equal
+- H1 (Alternative Hypothesis): At least 1 population mean is different from others
